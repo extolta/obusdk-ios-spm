@@ -8,9 +8,8 @@ The SDK is available as an XCFramework, designed to be used for both simulators 
 
 | Requirement | Minimum Version |
 |-------------|-----------------|
-| iOS         | 13.0+           |
-| Xcode       | 14.0+           |
-| Swift       | 5.3+            |
+| iOS         | 15.0+           |
+| Xcode       | 27.0+           |
 
 ## Installation (Swift Package Manager)
 
