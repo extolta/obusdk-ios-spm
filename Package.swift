@@ -1,4 +1,4 @@
-// swift-tools-version:5.3
+// swift-tools-version:5.5
 // The swift-tools-version declares the minimum version of Swift required to build this package.
 
 import PackageDescription
@@ -6,7 +6,7 @@ import PackageDescription
 let package = Package(
   name: "OBUSDK",
     platforms: [
-      .iOS(.v13)
+      .iOS(.v15)
     ],
   products: [
     .library(
@@ -17,8 +17,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "OBUSDK",
-      url: "https://extol.mycloudrepo.io/public/repositories/extol-ios/extol-3.1.0.zip",
-      checksum: "179e473825a633497eecde72635b970ad97dab73e9af1dbe29886613f6186a08"
+      url: "https://extol.mycloudrepo.io/public/repositories/extol-ios/extol-3.2.0.zip",
+      checksum: "d77eb04ca68e1f77d8cefcaab2304f9707b2cceadaa36d5bcaa37d0c58b18752"
     )
   ]
 )
