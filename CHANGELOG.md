@@ -3,6 +3,11 @@
 All notable changes to the EXTOL OBU SDK will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
+## [3.2.0] - 2026-12-14
+
+### Added
+- Minimum supported iOS is now 15.0 (was 13.0)
+- SDK logs cleaned up 
 
 ## [3.1.0] - 2026-07-27
 
